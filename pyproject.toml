@@ -1,0 +1,8 @@
+[project]
+name = "lab-03-raft"
+version = "0.1.0"
+description = "Distributed task queue with simplified Raft leader election"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+]

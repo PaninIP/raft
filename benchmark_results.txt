@@ -1,0 +1,4 @@
+Tasks verified on each node: 500
+Mean latency: 3.421 ms
+Throughput: 292.28 tasks/s
+Total time: 1.711 s

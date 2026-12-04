@@ -1,0 +1,22 @@
+Using CPython 3.13.5 interpreter at: /usr/bin/python3
+Creating virtual environment at: .venv
+10:19:56.632 Node 3: FOLLOWER -> CANDIDATE | term=1 | Election timeout
+10:19:56.634 Node 3: CANDIDATE -> LEADER | term=1 | Votes: [1, 2, 3]
+10:19:56.639 Node 3: synchronized 0 tasks
+[1] Election: OK, node=3, 235.9 ms
+[2a] Follower rejects client: OK
+[2b] Round-robin: OK, {1: 4, 2: 3, 3: 3}
+10:19:56.678 Node 3: LEADER -> FOLLOWER | term=1 | Node stopped/restarted
+10:19:56.678 Node 3: OFFLINE
+10:19:56.819 Node 2: FOLLOWER -> CANDIDATE | term=2 | Election timeout
+10:19:56.824 Node 2: CANDIDATE -> LEADER | term=2 | Votes: [1, 2]
+10:19:56.830 Node 2: synchronized 10 tasks
+[3] Failover: OK, 3 -> 2, 155.8 ms
+[4] Five new tasks after failover: OK
+[5] All 15 tasks preserved, active catalogs equal: OK
+10:19:56.857 Node 3: ONLINE
+10:19:56.891 Node 1: OFFLINE
+[6] Follower failure: OK
+10:19:56.903 Node 1: ONLINE
+[7] Follower recovery: OK, all catalogs contain 18 tasks
+ALL TESTS PASSED
